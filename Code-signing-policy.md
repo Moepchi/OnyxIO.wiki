@@ -6,8 +6,8 @@ Free code signing provided by [SignPath.io](https://about.signpath.io/), certifi
 
 ## What is signed
 
-Only `DarkMountDeck.exe` from the [releases](https://github.com/Moepchi/dark-mount-deck/releases) of this repository.
-It is built by GitHub Actions ([`release.yml`](https://github.com/Moepchi/dark-mount-deck/blob/main/.github/workflows/release.yml))
+Only `OnyxIO.exe` from the [releases](https://github.com/Moepchi/OnyxIO/releases) of this repository.
+It is built by GitHub Actions ([`release.yml`](https://github.com/Moepchi/OnyxIO/blob/main/.github/workflows/release.yml))
 directly from the tagged commit of the public source code – never on a private machine. Third-party files such as
 Stream Deck plugins are not part of the release and are never signed by this project.
 
@@ -26,7 +26,7 @@ This also applies to AI-assisted changes. All team members use multi-factor auth
 This program will not transfer any information to other networked systems unless specifically requested by the user
 or the person installing or operating it. In detail:
 
-- **Update check** – off by default. Only if you tick *Check for updates*, Deck asks the public GitHub API once per
+- **Update check** – off by default. Only if you tick *Check for updates*, OnyxIO asks the public GitHub API once per
   start for the latest release number. Nothing about you or your keyboard is sent.
 - **Actions you set up yourself** – opening a website, running a command, or Stream Deck plugins you install – connect
   wherever *you* point them. Plugins are third-party software with their own privacy rules.
@@ -41,8 +41,8 @@ Kostenlose Code-Signatur durch [SignPath.io](https://about.signpath.io/), Zertif
 
 ## Was signiert wird
 
-Nur `DarkMountDeck.exe` aus den [Releases](https://github.com/Moepchi/dark-mount-deck/releases) dieses Repositorys.
-Sie wird von GitHub Actions ([`release.yml`](https://github.com/Moepchi/dark-mount-deck/blob/main/.github/workflows/release.yml))
+Nur `OnyxIO.exe` aus den [Releases](https://github.com/Moepchi/OnyxIO/releases) dieses Repositorys.
+Sie wird von GitHub Actions ([`release.yml`](https://github.com/Moepchi/OnyxIO/blob/main/.github/workflows/release.yml))
 direkt aus dem getaggten Commit des öffentlichen Quellcodes gebaut – nie auf einem privaten Rechner. Fremde Dateien wie
 Stream-Deck-Plugins gehören nicht zum Release und werden von diesem Projekt nie signiert.
 
@@ -62,7 +62,7 @@ und SignPath.
 Dieses Programm überträgt keine Informationen an andere Systeme im Netz, außer der Nutzer oder die Person, die es
 installiert oder betreibt, verlangt das ausdrücklich. Im Einzelnen:
 
-- **Update-Prüfung** – standardmäßig aus. Nur wenn du *Nach Updates suchen* anhakst, fragt Deck einmal pro Start die
+- **Update-Prüfung** – standardmäßig aus. Nur wenn du *Nach Updates suchen* anhakst, fragt OnyxIO einmal pro Start die
   öffentliche GitHub-API nach der neuesten Versionsnummer. Dabei wird nichts über dich oder deine Tastatur gesendet.
 - **Aktionen, die du selbst einrichtest** – Website öffnen, Befehl ausführen oder Stream-Deck-Plugins, die du
   installierst – verbinden sich dorthin, wohin *du* sie schickst. Plugins sind Fremdsoftware mit eigenen Regeln.
